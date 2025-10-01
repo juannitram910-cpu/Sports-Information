@@ -1,0 +1,146 @@
+body{
+    background-color: #93caed;
+    padding:0;
+    margin:0;
+    font-family: "Roboto", sans-serif;
+    background-image: url("pics.jpg");
+    background-size:200vw 150vw;
+    background-repeat:no-repeat;
+    background-position-x: center;
+    background-position-y: -35vw;
+    
+}
+
+/*The background of the upper part*/
+.head{
+    background:radial-gradient(circle, #005688,#3982b8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    font-family: "Roboto", sans-serif;
+}
+
+/*to remove the blue line of the logo*/
+.head a{
+    text-decoration:none;
+    color:black;
+}
+
+.head .logo{
+font-weight:bold;
+font-size:4vw;
+}
+
+/*For the navbar of home about and more*/
+.navbar{
+    display:flex;
+    gap:10px;
+}
+
+
+.navbar a{
+    font-style: bold;
+    font-size: 1.5vw;
+    color: black;
+    text-decoration: none;
+}
+
+.info1{
+    text-align: left;
+    font-style:italic;
+    font-size:4vw;
+    padding-left:1vw;
+    margin:0px;
+    padding-top:15vw;
+    gap:10px;
+    text-shadow: -15px 1px black;
+    color:white;
+    font-style: italic;
+    font-size: 8vw;
+    margin: 0;
+    margin-left:17vw;
+}
+
+.info2{
+   text-align: left;
+    font-style:italic;
+    font-size:4vw;
+    padding-left:13vw;
+    margin:0px;
+    padding-top:5vw;
+    text-shadow: -15px 1px black;
+    color:white;
+    margin-left: 17vw;
+
+}
+
+
+
+.layout {
+    display: flex;
+    justify-content: flex-start;      
+    align-items: center;
+    margin-top: 50px;
+    gap: 5.5em;
+}
+
+/*stacking of text*/
+.block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* Image beside text */
+.image-block img {
+    width: 25vw;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.title9{
+    text-align: left;
+    margin:0;
+    padding:0;
+    font-size:3.5em;
+
+}
+
+.title9 h1{
+    margin:0;
+    padding:0;
+}
+
+.GImage-desc{
+    display: flex;
+    justify-content: flex-start;      
+    align-items: center;
+    margin:0;
+    gap: 2.5vw;
+}
+
+.description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    font-size: 3vw;
+    margin-right:1vw;
+    
+}
+
+.GImage{
+    padding:0;
+    margin:0;
+    display:block;
+}
+
+.GImage-desc img{
+    width: 25vw;
+    height:auto;
+    display:block;
+}

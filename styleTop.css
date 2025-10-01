@@ -1,0 +1,90 @@
+body{
+    background-color: #93caed;
+    padding:0;
+    margin:0;
+    font-family: "Roboto", sans-serif;
+}
+
+/*nakakatamad na mag comment last na to*/
+.head{
+    background:radial-gradient(circle, #005688,#3982b8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.head a{
+    text-decoration:none;
+    color:black;
+}
+
+.head .logo{
+font-weight:bold;
+font-size:4vw;
+}
+
+.navbar{
+    display:flex;
+    gap:10px;
+}
+
+.navbar a{
+    font-style: bold;
+    font-size: 1.5vw;
+    color: black;
+    text-decoration: none;
+}
+
+header{
+    padding: 10px;
+    padding-bottom:5px;
+    margin-bottom:0;
+    text-align: center;
+    margin-bottom: 0.4em;
+    font-size:2em;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: white;
+    border-radius: 2em;
+    border:solid;
+}
+
+section {
+    margin-bottom: 30px;
+    font-size:1em;
+}
+
+h2, h3 {
+    color: #005688;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 5px;
+    font-size:2em;
+}
+
+h4 {
+    margin-top: 15px;
+    color: #003c5a;
+}
+
+p {
+    margin: 8px 0 15px 0;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #0077cc;
+}
